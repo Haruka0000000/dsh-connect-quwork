@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="QuWork">
+  <rect width="64" height="64" rx="14" fill="#1f6feb"/>
+  <path d="M20 40V24h5v16h-5zm9 0V30h5v10h-5zm9 0V20h5v20h-5z" fill="#ffffff" opacity="0.92"/>
+  <circle cx="46" cy="46" r="7" fill="#ffffff"/>
+  <path d="M43.6 46l1.8 1.9 3.2-3.6" stroke="#1f6feb" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

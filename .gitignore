@@ -1,0 +1,32 @@
+# --- Windows / 编辑器 ---
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# --- 本地调试与个人数据（绝不提交） ---
+.autoclaw-probe/
+.quwork-dev/
+*.local.json
+.quwork-*.json
+.env
+.env.*
+
+# --- 凭据（任何形式都不提交） ---
+*.credentials.yaml
+*.credentials.yml
+credentials.yaml
+*.pem
+*.key
+
+# --- 构建 / 系统 ---
+dist/
+*.log
+.DS_Store

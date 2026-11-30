@@ -1,0 +1,9 @@
+# dsh-connect-quwork bundle patch.
+#
+# 只插入本插件自身。qurwork 这条模型路由由宿主半侧在加载时
+# 通过 configEditor 服务合并进现有的 `llm-pi-ai` 条目，
+# 因此不会覆盖 zhipu / groq 等已有 provider，也不会与 pi-ai 内置
+# 的 provider 目录冲突（同包挂两次会被它自己的注册表拒绝）。
+- insert:
+    - id: dsh-connect-quwork
+      name: 'dsh-connect-quwork'
