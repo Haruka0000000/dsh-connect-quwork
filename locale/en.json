@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "QuWork Connector",
+    "description": "Connects the models signed in to a local QuWork client into DeepSeek Harness, with automatic daily check-in and a credit balance readout.",
+    "detail": "Reads the model key and login session left by the local QuWork client and registers them as the qurwork provider. While a QuWork model is selected, the credit balance is shown below the composer, and the daily check-in runs automatically. Every request spends credits from that QuWork account."
+  },
+  "ui": {
+    "balanceTitle": "QuWork credit balance, click for check-in details",
+    "balanceDisconnected": "QuWork not connected",
+    "balanceExpired": "Sign-in expired",
+    "balanceDays": "{days} day streak",
+    "detailBalance": "Balance {total}",
+    "detailCheckedIn": "Checked in today",
+    "detailNext": "Next claim {time}",
+    "detailBalanceError": "Balance read failed: {message}",
+    "signInSuccess": "Checked in, +{points} credits ({days} day streak)",
+    "signInAlready": "Already checked in today"
+  }
+}

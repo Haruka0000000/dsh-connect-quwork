@@ -1,6 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="QuWork">
-  <rect width="64" height="64" rx="14" fill="#1f6feb"/>
-  <path d="M20 40V24h5v16h-5zm9 0V30h5v10h-5zm9 0V20h5v20h-5z" fill="#ffffff" opacity="0.92"/>
-  <circle cx="46" cy="46" r="7" fill="#ffffff"/>
-  <path d="M43.6 46l1.8 1.9 3.2-3.6" stroke="#1f6feb" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="QuWork Connector">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f6feb"/>
+      <stop offset="100%" stop-color="#0d3f8f"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="check" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+
+  <!-- 三根高低不同的柱：代表模型目录 -->
+  <rect x="30" y="66" width="14" height="30" rx="4" fill="url(#bar)"/>
+  <rect x="52" y="52" width="14" height="44" rx="4" fill="url(#bar)"/>
+  <rect x="74" y="38" width="14" height="58" rx="4" fill="url(#bar)"/>
+
+  <!-- 右侧签到勾选徽标 -->
+  <circle cx="96" cy="88" r="22" fill="url(#check)" stroke="#0b2f6b" stroke-width="4"/>
+  <path d="M86 88.5l6.8 7.2L107 80" fill="none" stroke="#ffffff" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 顶部连接弧线，示意「接入」 -->
+  <path d="M34 30c18-10 42-10 60 0" fill="none" stroke="#ffffff" stroke-opacity="0.55"
+        stroke-width="5" stroke-linecap="round"/>
 </svg>

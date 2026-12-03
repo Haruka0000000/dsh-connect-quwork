@@ -197,6 +197,19 @@ README.md
 
 装好后在模型选择器里应能看到 **QuWork**。
 
+> 用**包名**安装，不要填 GitHub 地址——从 GitHub 直接装的插件拿不到更新提示。
+
+### 生效方式
+
+| 改了哪里 | 怎么生效 |
+|---|---|
+| `lib/host.js`、`package.json`、`cordis.patch.yml`、`locale/*.json` | **彻底退出 DSH 再启动**（宿主是 Node 进程，没有热重载） |
+| `lib/client.js` | 页面里 **Ctrl+Shift+R 硬刷新**（Ctrl+R 只从内存缓存重载，最容易误判「改了没用」） |
+
+## 版本
+
+当前 `0.10.0`。本版按 `dsh-model-provider-plugin` 规范补齐：三件注册（含 `registerConfigurableProviders` 与 `registerModelDiscovery`）、`providerRetryPolicy` 只重试传输/超时、locale 双语、图标、peer 依赖声明。
+
 ## 许可证
 
 MIT，见 [LICENSE](./LICENSE)。

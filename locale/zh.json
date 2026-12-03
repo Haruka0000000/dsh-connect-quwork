@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "QuWork 连接器",
+    "description": "把本机 QuWork 客户端已登录的模型接入 DeepSeek Harness，并提供每日自动签到与积分余额显示。",
+    "detail": "读取本机 QuWork 客户端留下的模型密钥与登录会话，注册为 qurwork provider。选中 QuWork 模型时在输入框下方显示积分余额，并每天自动完成签到领取积分。所有请求都会消耗 QuWork 账号积分。"
+  },
+  "ui": {
+    "balanceTitle": "QuWork 积分余额，点击看签到详情",
+    "balanceDisconnected": "QuWork 未连接",
+    "balanceExpired": "登录过期",
+    "balanceDays": "连续 {days} 天",
+    "detailBalance": "余额 {total} 分",
+    "detailCheckedIn": "今日已签到",
+    "detailNext": "下次可领 {time}",
+    "detailBalanceError": "余额读取失败：{message}",
+    "signInSuccess": "签到成功，+{points} 积分（连续 {days} 天）",
+    "signInAlready": "今天已签到"
+  }
+}

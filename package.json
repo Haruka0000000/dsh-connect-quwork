@@ -1,6 +1,6 @@
 {
   "name": "dsh-connect-quwork",
-  "version": "0.9.0",
+  "version": "0.10.1",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,12 +8,14 @@
   },
   "description": "把本机 QuWork (quwork-desktop) 的模型接入 DeepSeek Harness，并在输入框旁常驻显示积分余额、自动完成每日签到。",
   "main": "lib/host.js",
+  "icon": "./icon.svg",
   "exports": {
     ".": "./lib/host.js",
     "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json",
-    "./icon": "./icon.svg"
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
   },
   "dsh": {
     "bundle": {
@@ -24,10 +26,29 @@
       "inject": ["@deepseek-ai/dsh-client-locale"]
     }
   },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.2.1-rc.1 <0.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-llm": {
+      "optional": true
+    }
+  },
   "files": [
     "lib",
+    "locale/*.json",
     "cordis.patch.yml",
     "icon.svg",
-    "README.md"
-  ]
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haruka0000000/dsh-connect-quwork.git"
+  },
+  "homepage": "https://github.com/Haruka0000000/dsh-connect-quwork#readme",
+  "bugs": {
+    "url": "https://github.com/Haruka0000000/dsh-connect-quwork/issues"
+  },
+  "license": "MIT"
 }
